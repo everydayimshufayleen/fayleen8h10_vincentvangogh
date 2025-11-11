@@ -1,0 +1,173 @@
+<html>
+<head>
+  <title>Vincent Van Gogh || About</title>
+  <style>
+    body {
+      background-image: url(bgaboutvvg.png);
+      background-size: cover;
+      background-attachment: fixed;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: rgb(173, 192, 198);
+      height: 50px;
+      text-align: right;
+      border: 5px solid;
+      width: 1280px;
+      margin: -10px auto 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      box-shadow: 0 8px 16px rgba(6, 48, 95, 0.2);
+      gap: 10px;
+      padding-right: 20px;
+    }
+
+    h1 {
+      font-size: 35px;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      color: rgb(20, 52, 91);
+      text-shadow: 5px 5px rgb(143, 174, 183);
+      margin-left: 20px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-family: 'Times New Roman', Times, serif;
+      color: black;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+           a img{
+          display: inline-block;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+           border-radius: 10px;
+           }
+          a img:hover {
+          transform: scale(1.1);
+          box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        }
+
+    .arrow {
+      display: inline-block;
+      font-size: 40px;
+      color: rgb(20, 52, 91);
+      animation: bounce 0.6s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+      0%   { transform: translateY(0); }
+      25%  { transform: translateY(-5px); }
+      50%  { transform: translateY(5px); }
+      75%  { transform: translateY(-5px); }
+      100% { transform: translateY(0); }
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 960px 320px;
+      grid-template-rows: auto auto auto;
+      width: 1280px;
+      margin: 20px auto;
+      gap: 10px;
+    }
+
+    .div1 {
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.6);
+      border-radius: 8px;
+      width: 940px;
+    }
+
+    .div2 {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .div2 img {
+      width: 300px;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .div3 {
+    grid-column: span 2;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    }
+
+  .div3 img {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(6, 48, 95, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.div3 img:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+     <a href="aboutme.html"> 
+     <img src="link.png" alt="home" width="50";>
+     </a>
+     <a href="homevangogh.html">
+    <img src="home1.png" alt="about2" width="50";></a>
+    <a href="about2vincentvangogh.html">
+    <img src="about2.png" alt="about2" width="50";></a>
+    <text style="color: #617b91; margin-left: 700px; font-family: Brush Script MT, cursive; font-size: 35px;">
+      The Post-Impressionist painter
+    </text>
+  </header>
+
+  <h1>Who is Vincent Van Gogh?</h1>
+
+  <div class="grid-container">
+    <div class="div1">
+      <h2>
+        Vincent van Gogh was a Dutch painter, generally considered to be the greatest after 
+        Rembrandt van Rijn, and one of the greatest of the Post-Impressionists. He sold only one 
+        artwork during his life, but in the century after his death he became one of the most recognized
+        painters of all time. His work is characterized by bold colors and expressive brushwork. Though
+        he struggled with mental health, his passion and innovation shaped modern art. Vincent van Gogh,
+        born in 1853, grew up in the southern Netherlands, where his father was a minister. After seven
+        years at a commercial art firm, Van Gogh's desire to help humanity led him to become a teacher, 
+        preacher, and missionary—yet without success. Working as a missionary among coal miners in Belgium, 
+        he had begun to draw in earnest; finally, dismissed by church authorities in 1880, he found his vocation
+        in art.
+      </h2>
+      <br>
+      <h1>Famous artworks <span class="arrow">↓</span></h1>
+    </div>
+
+    <div class="div2">
+      <img src="vincentvangoghportrait.png" alt="Vincent van Gogh portrait">
+    </div>
+
+    <div class="div3">
+    <img src="starrryyynight.png.png">
+    <img src="vvggportrait.png">
+    <img src="starrynightoverrhone.png">
+    <img src="greenwheatfields.png">
+    </div>
+  </div>
+</body>
+</html>
